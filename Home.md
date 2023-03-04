@@ -53,5 +53,32 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
 * Cada pergunta poderá ter várias opções de resposta associadas a ela, porém somente uma marcada como verdadeira;
 * No ato de criação da pergunta é criado automaticamente a opção de resposta 'Nenhuma das respostas' marcada como verdadeira; Quando for criada uma opção de resposta e ela for marcada como verdadeira, automaticamente 'Nenhuma das resposta' é marcada como falso;
 
+4) ### Respostas (endpoint Answers)
+* Cada resposta estará associado a uma pergunta;
+* A cada resposta terá a opção de marcar como verdadeira ou falsa;
+* A alteração da resposta só podem ser feita na resposta que for verdadeira, pois o restante das opções são alteradas automaticamente para falso;
+
+## Participantes
+
+1) ### Acesso
+* O acesso é o mesmo do administrador, faz-se um cadastro pelo endpoint (Restrations)
+* Faz se o login pelo endpoint (Sessions), onde será gerado um Token de acesso;
+* Acesso a edição de seus dados cadastrais, ou deletar caso queira;
+
+2) ### Provas
+* Terá acesso a todas provas (aprovadas pela administração) disponíveis no sistema;
+* Poderá escolher de quais provas quer participar;
+* Acesso a lista de todas as provas que participa;
+* Todas as provas feitas poderão ser editadas;
+* Ao termino de cada prova ele já terá acesso ao score (pontuação);
+* Caso deseje ele poderá excluir-se de determinadas provas;
+
+## Documentaçãi dos Endpoints
+* O melhor conhecimento de todos os endpoints poderá ser visto pela documentação através do link com a configuração final de /api-docs;
+
+#### Exemplo: https://questions-api.com/api-docs
+
+<img src="https://github.com/wlosantos/questions-app/blob/develop/public/fractal_swagger.png" />
+
 
  
