@@ -29,9 +29,14 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
 ```
 Obs: Os demais usuário são cadastrados automaticamente como participantes, onde, somente o administrador, poderá dar a esse usuário o poder de ser um administrador.
 
-2) ### Liberação de acesso; 
+2) ### Liberação de acesso;
 
+* O acesso é feito pelo endpoint Sessions que identifica o usuário através de seu email e senha e gera um Token liberando assim o acesso;
+```json
+{
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IndlbmRlbG9wZXNAZW1haWwuY29tIn0.fxAfm1wnWPY5RrsAxnnl7RMLyYOadyfiUUGnOmoe06E"
+}
+```
 
-### O acesso ao sistema é feito pelo endpoint Registration que recebe, com as suas devidas validações os seguintes dados:
 
  
