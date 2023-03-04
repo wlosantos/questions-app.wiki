@@ -73,7 +73,7 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
 * Ao termino de cada prova ele já terá acesso ao score (pontuação);
 * Caso deseje ele poderá excluir-se de determinadas provas;
 
-## Documentaçãi dos Endpoints
+# Documentaçãi dos Endpoints
 * O melhor conhecimento de todos os endpoints poderá ser visto pela documentação através do link com a configuração final de /api-docs;
 
 #### Exemplo: https://questions-api.com/api-docs
