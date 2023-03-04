@@ -9,4 +9,5 @@ Por outro lado, os participantes podem se concentrar nas provas disponíveis, e 
 Com esse webserver-api o processo de criação, gerenciamento e participação em provas nunca foi tão fácil.
 
 ### Veja como funciona:
+[Wiki](https://github.com/wlosantos/questions-app/wiki)
  
