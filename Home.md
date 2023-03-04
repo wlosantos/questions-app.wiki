@@ -1,13 +1,37 @@
-# Bem-vindo ao questions-app wiki!
+# Question-api
 
-Este webserver-api é um servidor de provas e testes construído com Rails 7 API-only e outros recursos de autorização e autenticação! Com ele, você pode criar, gerenciar e participar de provas com facilidade. Com dois tipos de usuários - administrador e participante - nossos recursos são adaptados às necessidades específicas de cada um. 
+O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, com authenticação de Token (jwt) que tem como objetivo oferecer uma Api server para criar e gerenciar provas. Com essa API, os administradores criarão provas de multiplas escolhas onde os usuários podem escolher as provas disponível e realiazarem os teste. Os participantes poderão editar as respostas, o que alterá o score final dessa prova. A cada questão poderão quantas opções os administradores definirem. Toda prova terá uma pontuação máxima de 10, o que será divida pela quantidade de perguntas adicionadas pelos administradores.
 
-Os administradores têm o poder de criar provas personalizadas, com perguntas e opções de múltiplas escolhas, além de gerenciar o acesso a estas provas pelos participantes. Eles podem monitorar a construção da prova, perguntas e suas opções de respostas, e só depois libera-las para acesso.
+## Base de dados da Api:
+<img src="https://github.com/wlosantos/questions-app/blob/develop/public/fractal_dbase.png" width="550" />
 
-Por outro lado, os participantes podem se concentrar nas provas disponíveis, e ao escolher uma delas, ela ficará disponível para ele responder e até editar suas respostas. Após a conclusão da prova ele já terá acesso ao resultado final de acúmulo de pontos para este prova. Além do participante poder realizar as provas, todas as provas que ele realizar ficará registrada em seu histórico, podem assim editar qualquer uma delas. Cada participante só tem acesso as suas provas.
+## Acesso ao sistema
 
-Com esse webserver-api o processo de criação, gerenciamento e participação em provas nunca foi tão fácil.
+1) ### Criar um administrador
+* Para a criação de usuário no endpoint Registration funciona como um sign-up padrão para o usuário;
+* Depois de cadastrado com um formulário de login e senha o endpoint Session faz a identificação e gera o token;
+* Com o sistema rodando, todo os usuário criação são categorizados automaticamente como 'Participante' podendo apenas gerenciar sua conta e suas provas;
+* Como o gerenciamento e administração só pode ser data se o usuário for admin, o sistema cadastrará e idenficará automaticamente o primeiro cadastrado como participante e Admin;
 
-### Veja como funciona:
-[Wiki](https://github.com/wlosantos/questions-app/wiki)
+```json
+{
+  "data": {
+    "id": "1",
+    "type": "users",
+    "attributes": {
+      "name": "Wendel Lopes",
+      "email": "wendelopes@email.com",
+      "username": "lednew",
+      "role": "participant, admin"
+     }
+   }
+} 
+```
+Obs: Os demais usuário são cadastrados automaticamente como participantes, onde, somente o administrador, poderá dar a esse usuário o poder de ser um administrador.
+
+2) ### Liberação de acesso; 
+
+
+### O acesso ao sistema é feito pelo endpoint Registration que recebe, com as suas devidas validações os seguintes dados:
+
  
