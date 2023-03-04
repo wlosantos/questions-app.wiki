@@ -46,6 +46,7 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
 2) ### Provas/Testes (endpoint Exams)
 * Cada prova terá um tema (nome) e uma matéria associada (subject);
 * Cada prova possui um grupo de status (pending, waiting, approved, rejected) que determinará o acesso da prova pelos participantes. O objetivo principal é evitar o acesso a prova pelo participante enquanto ela está sendo criada;
+* A prova tem uma coluna chamada blocked, que tem o objetivo de bloquear a criação de novas perguntas;
 * A prova também possui uma data final que caso seja preenchida pela administração o participante não terá acesso a essa prova;
 
 3) ### Perguntas (endpoint Questions)
