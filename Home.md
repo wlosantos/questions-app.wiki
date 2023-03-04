@@ -27,7 +27,7 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
    }
 } 
 ```
-Obs: Os demais usuário são cadastrados automaticamente como participantes, onde, somente o administrador, poderá dar a esse usuário o poder de ser um administrador.
+* Obs: Os demais usuário são cadastrados automaticamente como participantes, onde, somente o administrador, poderá dar a esse usuário o poder de ser um administrador.
 
 2) ### Liberação de acesso;
 
@@ -37,6 +37,11 @@ Obs: Os demais usuário são cadastrados automaticamente como participantes, ond
   "token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IndlbmRlbG9wZXNAZW1haWwuY29tIn0.fxAfm1wnWPY5RrsAxnnl7RMLyYOadyfiUUGnOmoe06E"
 }
 ```
+
+## Gerenciando o sistema
+
+1 ### Máterias (endpoint Subject)
+* A criação de provas só é permitida se ele estiver associada a uma matéria
 
 
  
