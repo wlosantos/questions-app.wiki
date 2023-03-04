@@ -40,8 +40,18 @@ O Question-Api é um projeto de API Webserver construído em Rails 7 api-only, c
 
 ## Gerenciando o sistema
 
-1 ### Máterias (endpoint Subject)
-* A criação de provas só é permitida se ele estiver associada a uma matéria
+1) ### Máterias (endpoint Subjects)
+* A criação de provas só é permitida se ele estiver associada a uma matéria;
+
+2) ### Provas/Testes (endpoint Exams)
+* Cada prova terá um tema (nome) e uma matéria associada (subject);
+* Cada prova possui um grupo de status (pending, waiting, approved, rejected) que determinará o acesso da prova pelos participantes. O objetivo principal é evitar o acesso a prova pelo participante enquanto ela está sendo criada;
+* A prova também possui uma data final que caso seja preenchida pela administração o participante não terá acesso a essa prova;
+
+3) ### Perguntas (endpoint Questions)
+* Cada pergunta estará associada a uma prova (exam), por isso só é possível criar perguntas caso exista uma prova;
+* Cada pergunta poderá ter várias opções de resposta associadas a ela, porém somente uma marcada como verdadeira;
+* No ato de criação da pergunta é criado automaticamente a opção de resposta 'Nenhuma das respostas' marcada como verdadeira; Quando for criada uma opção de resposta e ela for marcada como verdadeira, automaticamente 'Nenhuma das resposta' é marcada como falso;
 
 
  
